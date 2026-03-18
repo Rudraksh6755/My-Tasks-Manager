@@ -1,0 +1,89 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Roboto';
+}
+
+.app-container {
+  display: flex;
+  min-height: 100vh;
+  background-color: #131213;
+}
+
+/* LEFT SIDE */
+.left-container {
+  width: 35%;
+  background-color: #1a171d;
+  padding: 40px;
+}
+
+.main-heading {
+  color: #f3aa4e;
+  font-size: 28px;
+  margin-bottom: 30px;
+}
+
+.label {
+  display: block;
+  color: #f1f5f9;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.input,
+.select {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  margin-bottom: 20px;
+  background-color: #f8f8f8;
+  outline: none;
+}
+
+.add-button {
+  background-color: #f3aa4e;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+/* RIGHT SIDE */
+.right-container {
+  width: 65%;
+  padding: 40px;
+  background-color: #131213;
+}
+
+.tags-heading,
+.tasks-heading {
+  color: #f1f5f9;
+  font-size: 22px;
+  margin-bottom: 15px;
+}
+
+.tags-list {
+  list-style-type: none;
+  padding-left: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 30px;
+}
+
+.tasks-list {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+.no-tasks {
+  color: #64748b;
+  text-align: center;
+  margin-top: 60px;
+  font-size: 20px;
+}
